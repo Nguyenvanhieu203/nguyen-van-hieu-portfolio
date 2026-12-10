@@ -1,15 +1,16 @@
-# Nguyễn Văn Hiếu — CV-based Portfolio
+# Nguyễn Văn Hiếu — Portfolio
 
-This is a static, responsive, bilingual (English/Vietnamese) portfolio populated from the supplied 3-page CV.
+Website tĩnh (HTML/CSS/JS thuần), song ngữ Việt/Anh, có chế độ sáng/tối, responsive.
 
-## Run locally
-Open `index.html` in a browser, or run `python -m http.server 8000` in this directory and visit http://localhost:8000.
+## Chạy thử
+Mở `index.html` bằng trình duyệt, hoặc chạy `python -m http.server 8000` rồi vào http://localhost:8000.
 
-## Update content
-Edit `data.js`. It contains the profile summary, VNPost work experience, all five projects with role/team size/technologies/responsibilities/achievements, technical skills, education, award, and public contact details.
+## Sửa nội dung
+Toàn bộ nội dung nằm trong `data.js` (giới thiệu, kinh nghiệm, dự án, kỹ năng, học vấn, giải thưởng, liên hệ).
+Văn bản giao diện (menu, nút) nằm trong biến `T` ở đầu `app.js`.
 
 ## Deploy
-Upload the folder to a GitHub repository and connect it to Cloudflare Pages (Framework preset: None; build command: blank; output directory: `/`) or enable GitHub Pages from the repository Settings.
+Xem `DEPLOY-VI.md`.
 
-## Source fidelity notes
-Content is based on the uploaded CV. The CV's own wording "nearly 2 years" is retained verbatim in the summary; it has not been recalculated. Project date ranges and team sizes are transcribed as stated. No GitHub or LinkedIn URL was supplied, so those links are omitted.
+## Nguồn nội dung
+Theo CV TopCV bản tiếng Việt (12/2026). Các mục CV còn để trống (TOEIC, tên thuật toán của hệ thống đạo văn) chưa đưa lên web; mô tả hệ thống PUD được viết ngắn dựa trên tên hệ thống.
