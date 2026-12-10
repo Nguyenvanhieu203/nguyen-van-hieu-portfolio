@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Nguyễn Văn Hiếu — .NET Backend Developer building reliable enterprise applications.">
+<title>Nguyễn Văn Hiếu | .NET Backend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav"><a class="brand" href="#home">H<span>.</span></a><nav><a href="#about" data-i="navAbout">About</a><a href="#experience" data-i="navExperience">Experience</a><a href="#projects" data-i="navProjects">Projects</a><a href="#skills" data-i="navSkills">Skills</a><a href="#contact" data-i="navContact">Contact</a></nav><button id="lang" class="lang" aria-label="Switch language">VI / EN</button></header>
+<main>
+<section id="home" class="hero wrap">
+<div class="hero-copy"><div class="eyebrow"><span class="pulse"></span><span data-i="eyebrow">OPEN TO MEANINGFUL ENGINEERING CHALLENGES</span></div>
+<p class="overline" data-i="hello">Hello, I'm</p><h1 id="name">Nguyễn Văn Hiếu<span>.</span></h1><h2 id="role">.NET Backend Developer</h2><p id="tagline" class="lead"></p>
+<div class="actions"><a class="btn primary" href="#projects" data-i="seeWork">Explore my work <span>↗</span></a><a class="btn secondary" href="#contact" data-i="getInTouch">Get in touch</a></div>
+<div class="hero-meta"><span>⌘ <b>C# / .NET</b></span><span>⌁ <b>Enterprise software</b></span><span>◎ <b>Hanoi, Vietnam</b></span></div></div>
+<div class="hero-art"><div class="orb"></div><div class="code-card"><div class="dots"><i></i><i></i><i></i><span>developer.cs</span></div><pre><code><em>public class</em> Developer
+{
+  <em>public string</em> Focus =&gt;
+    <str>".NET &amp; Backend"</str>;
+
+  <em>public string[]</em> Stack =&gt;
+  [
+    <str>"ASP.NET Core"</str>,
+    <str>"PostgreSQL"</str>,
+    <str>"Docker"</str>
+  ];
+}</code></pre><div class="card-foot"><span>BUILDING WITH PURPOSE</span><span>01 / 04</span></div></div><div class="float-tag tag-one">C# <b>✓</b></div><div class="float-tag tag-two">API · DATA · SYSTEMS</div></div>
+</section>
+<section id="about" class="section wrap"><div class="section-head"><p class="kicker">01 / <span data-i="aboutKicker">PROFILE</span></p><h2 data-i="aboutTitle">Engineering thoughtful<br><span>digital solutions.</span></h2></div><div class="about-grid"><p class="about-lead" id="aboutText"></p><div class="facts"><div><small data-i="basedIn">BASED IN</small><b id="location"></b></div><div><small data-i="focus">CORE FOCUS</small><b>.NET · Backend Engineering</b></div><div><small data-i="experienceLabel">EXPERIENCE</small><b id="duration"></b></div></div></div></section>
+<section id="experience" class="section wrap"><div class="section-head"><p class="kicker">02 / <span data-i="experienceKicker">CAREER</span></p><h2 data-i="experienceTitle">Where I've <span>made an impact.</span></h2></div><article class="experience-card"><div class="exp-top"><div><p class="kicker">CURRENT ROLE</p><h3 id="jobTitle"></h3><p id="company"></p></div><span class="period" id="jobPeriod"></span></div><p id="jobSummary" class="muted"></p><ul id="jobBullets" class="bullet-grid"></ul></article></section>
+<section id="projects" class="section wrap"><div class="section-head"><p class="kicker">03 / <span data-i="projectsKicker">SELECTED WORK</span></p><h2 data-i="projectsTitle">A few things I've <span>worked on.</span></h2><p class="muted" data-i="projectsSub">Enterprise systems, backend services, and products built with care.</p></div><div id="projectGrid" class="project-grid"></div></section>
+<section id="skills" class="section wrap"><div class="section-head"><p class="kicker">04 / <span data-i="skillsKicker">TOOLKIT</span></p><h2 data-i="skillsTitle">Technologies I <span>work with.</span></h2></div><div id="skillsGrid" class="skills-grid"></div></section>
+<section class="section wrap education"><div><p class="kicker" data-i="educationKicker">EDUCATION</p><h3 id="school"></h3><p id="degree" class="muted"></p><span id="eduPeriod" class="period"></span></div><div><p class="kicker" data-i="achievementKicker">RECOGNITION</p><p id="achievement"></p></div></section>
+<section id="contact" class="contact wrap"><p class="kicker">05 / <span data-i="contactKicker">LET'S CONNECT</span></p><h2 data-i="contactTitle">Have a project in mind?<br><span>Let's talk.</span></h2><p class="muted" data-i="contactSub">I'm always interested in thoughtful conversations and meaningful engineering work.</p><div class="contact-links" id="contactLinks"></div></section>
+</main><footer class="footer wrap"><span>© <span id="year"></span> Nguyễn Văn Hiếu</span><span data-i="footer">Designed with clarity. Built for the long term.</span><a href="#home">BACK TO TOP ↑</a></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
