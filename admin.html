@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin | Portfolio Nguyễn Văn Hiếu</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236366f1'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='34' fill='white'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+  <script>
+    (function(){var t=localStorage.getItem("portfolio-theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t;})();
+  </script>
+</head>
+<body class="admin">
+  <aside class="side">
+    <a class="brand" href="index.html" title="Về trang chính"><span class="brand-mark">H</span><span class="brand-text">Admin</span></a>
+    <nav class="side-nav" id="sideNav"></nav>
+    <div class="side-foot">
+      <button class="icon-btn" id="themeBtn" aria-label="Đổi giao diện sáng/tối">
+        <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <a class="side-link" href="index.html">← Trang chính</a>
+    </div>
+    <div class="account" id="account"></div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div>
+        <h1 id="pageTitle">Thông tin chung</h1>
+        <p class="save-state" id="saveState">Chưa có thay đổi</p>
+      </div>
+      <div class="top-actions">
+        <button class="abtn ghost" id="importBtn" title="Mở một file data.js hoặc .json">Nhập file</button>
+        <button class="abtn ghost danger" id="resetBtn" title="Bỏ bản nháp, quay về nội dung trong data.js">Huỷ nháp</button>
+        <a class="abtn ghost" id="previewBtn" href="index.html?preview" target="_blank" rel="noopener">Xem trước ↗</a>
+        <button class="abtn ghost" id="exportBtn" title="Tải file data.js về máy (Ctrl+Shift+S)">Tải data.js</button>
+        <button class="abtn primary" id="publishBtn" title="Lưu lên GitHub, website tự cập nhật (Ctrl+S)">Lưu lên web</button>
+        <input type="file" id="fileInput" accept=".js,.json" hidden>
+      </div>
+    </header>
+
+    <div class="help" id="help">
+      <b>Cách dùng:</b> sửa nội dung (tự lưu nháp trong trình duyệt) → <b>Xem trước</b> để kiểm tra →
+      <b>Lưu lên web</b> để đăng. Website tự cập nhật sau khoảng 1–2 phút.
+      <button class="help-x" id="helpX" aria-label="Ẩn">×</button>
+    </div>
+
+    <main class="editor" id="editor"></main>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <div class="modal" id="loginModal" hidden>
+    <form class="modal-card" id="loginForm">
+      <button type="button" class="modal-x" data-close aria-label="Đóng">×</button>
+      <div class="modal-ic"><svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></div>
+      <h2>Đăng nhập bằng GitHub</h2>
+      <p class="muted">Nội dung được lưu thẳng vào repo GitHub của website. Host (GitHub Pages / Cloudflare Pages) sẽ tự deploy lại.</p>
+      <div class="field">
+        <label for="tokenInput">GitHub token</label>
+        <input id="tokenInput" type="password" autocomplete="off" placeholder="github_pat_…" required>
+      </div>
+      <details class="howto">
+        <summary>Lấy token ở đâu? (làm 1 lần)</summary>
+        <ol>
+          <li>Mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained token mới</a>.</li>
+          <li><b>Repository access</b>: chọn <i>Only select repositories</i> → chọn repo website.</li>
+          <li><b>Permissions → Contents</b>: chọn <i>Read and write</i>.</li>
+          <li>Bấm <b>Generate token</b>, sao chép và dán vào ô trên.</li>
+        </ol>
+        <p class="muted small">Token chỉ lưu trong trình duyệt này, chỉ gửi tới api.github.com. Đừng chia sẻ token cho ai.</p>
+      </details>
+      <details class="howto">
+        <summary>Cấu hình repo</summary>
+        <div class="fields">
+          <div class="field half"><label for="cfgRepo">Repo (owner/tên)</label><input id="cfgRepo"></div>
+          <div class="field half"><label for="cfgBranch">Nhánh</label><input id="cfgBranch"></div>
+        </div>
+      </details>
+      <label class="switch remember"><input type="checkbox" id="rememberInput" checked><span></span>Ghi nhớ trên máy này</label>
+      <p class="json-err" id="loginErr"></p>
+      <button class="abtn primary block" id="loginSubmit">Đăng nhập</button>
+    </form>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,5 +1,12 @@
 (function () {
-  const D = window.PORTFOLIO_DATA;
+  let D = window.PORTFOLIO_DATA;
+  // Xem trước bản nháp từ admin.html (index.html?preview)
+  const PREVIEW = new URLSearchParams(location.search).has("preview");
+  if (PREVIEW) {
+    try { const d = JSON.parse(localStorage.getItem("portfolio-admin-draft")); if (d) D = d; } catch (e) {}
+    addEventListener("DOMContentLoaded", () => document.body.insertAdjacentHTML("beforeend",
+      '<div class="preview-bar">Đang xem bản nháp từ Admin<a href="admin.html">Quay lại sửa</a><a href="index.html">Thoát</a></div>'));
+  }
   let lang = localStorage.getItem("portfolio-lang") || "vi";
 
   const T = {

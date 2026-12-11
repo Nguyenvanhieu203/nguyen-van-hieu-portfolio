@@ -192,6 +192,7 @@ h1 { font-size: clamp(40px, 6.4vw, 72px); font-weight: 800; margin-top: 6px; let
 .project:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .project:hover::before { opacity: 1; }
 .project:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.project.featured { border-color: rgba(99, 102, 241, .35); background: linear-gradient(180deg, rgba(99, 102, 241, .07), transparent 40%), var(--surface); }
 .project-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
 .pnum { font: 600 14px var(--mono); color: var(--faint); }
 .project h3 { font-size: 21px; font-weight: 700; }
@@ -258,6 +259,10 @@ details[open] .less { display: inline; }
   .reveal { opacity: 1; transform: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Preview banner on index.html */
+.preview-bar { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 100; display: flex; align-items: center; gap: 12px; padding: 9px 10px 9px 16px; border-radius: 14px; background: #f59e0b; color: #1c1300; font-weight: 600; font-size: 14px; box-shadow: 0 10px 30px -10px rgba(0, 0, 0, .5); }
+.preview-bar a { padding: 6px 12px; border-radius: 9px; background: rgba(0, 0, 0, .15); }
 
 /* ============ Responsive ============ */
 @media (max-width: 1020px) {
