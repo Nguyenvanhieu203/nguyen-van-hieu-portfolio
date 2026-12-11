@@ -1,6 +1,6 @@
 // Nội dung website — chỉnh sửa bằng admin.html hoặc trực tiếp tại đây (định dạng JSON).
 window.PORTFOLIO_DATA = {
-  "name": "Nguyễn Văn Hiếu",
+  "name": "Nguyễn Văn Hiếu 123",
   "headline": ".NET Backend Developer",
   "email": "nguyenvanhieu2422003@gmail.com",
   "phone": "0388089507",
