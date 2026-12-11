@@ -134,42 +134,42 @@ window.PORTFOLIO_DATA = {
   "projects": [
     {
       "name": {
-        "vi": "Core API Gateway — Trang báo cáo",
-        "en": "Core API Gateway — Reporting portal"
+        "vi": "Hệ thống Hóa đơn điện tử",
+        "en": "Electronic Invoice System"
       },
       "period": {
-        "vi": "06/2026 — Nay",
-        "en": "06/2026 — 07/2026"
+        "vi": "2025 — Nay",
+        "en": "2025 — Present"
       },
       "client": "Vietnam Post",
-      "role": "Backend Developer",
-      "team": 2,
-      "featured": true,
+      "role": "Frontend Developer",
+      "team": 4,
       "desc": {
-        "vi": "API Gateway dùng chung của các hệ thống nội bộ. Phụ trách xác thực (authentication) và phân quyền (authorization) cho trang báo cáo.",
-        "en": "Shared API Gateway for internal systems. Responsible for authentication and authorization of the reporting portal."
+        "vi": "Hệ thống lập, tra cứu và quản lý hóa đơn điện tử.",
+        "en": "System for issuing, looking up and managing electronic invoices."
       },
       "stack": [
-        "ASP.NET Core",
-        "IdentityServer4",
-        "PostgreSQL",
-        "Docker",
-        "Jenkins"
+        "Angular 17",
+        "TypeScript",
+        "PrimeNG",
+        "REST API",
+        "Kubernetes"
       ],
       "points": {
         "vi": [
-          "Xây dựng chức năng đăng nhập và xác thực người dùng cho trang báo cáo của API Gateway.",
-          "Cài đặt phân quyền truy cập báo cáo theo vai trò/quyền của người dùng.",
-          "Tích hợp JWT (Access Token + Refresh Token) với IdentityServer4 theo chuẩn OAuth2/OpenID Connect.",
-          "Xử lý lỗi đăng nhập và phân quyền trên môi trường production."
+          "Xây dựng các module tạo, tra cứu, quản lý và báo cáo hóa đơn điện tử.",
+          "Phát triển chức năng xuất và tải hóa đơn định dạng PDF/XML theo quy định.",
+          "Xử lý validate form phức tạp và luồng nghiệp vụ nhiều bước (lập → ký → phát hành).",
+          "Tối ưu hiệu năng giao diện với danh sách lớn."
         ],
         "en": [
-          "Built login and user authentication for the API Gateway reporting portal.",
-          "Implemented role/permission-based access control for reports.",
-          "Integrated JWT (Access + Refresh Token) with IdentityServer4 following OAuth2/OpenID Connect.",
-          "Resolved login and authorization issues in production."
+          "Built modules for creating, searching, managing and reporting e-invoices.",
+          "Developed PDF/XML invoice export and download per regulations.",
+          "Handled complex form validation and multi-step workflows (draft → sign → issue).",
+          "Optimized UI performance for large lists."
         ]
-      }
+      },
+      "featured": true
     },
     {
       "name": {
@@ -211,44 +211,6 @@ window.PORTFOLIO_DATA = {
     },
     {
       "name": {
-        "vi": "Hệ thống Hóa đơn điện tử",
-        "en": "Electronic Invoice System"
-      },
-      "period": {
-        "vi": "2025 — Nay",
-        "en": "2025 — Present"
-      },
-      "client": "Vietnam Post",
-      "role": "Frontend Developer",
-      "team": 4,
-      "desc": {
-        "vi": "Hệ thống lập, tra cứu và quản lý hóa đơn điện tử.",
-        "en": "System for issuing, looking up and managing electronic invoices."
-      },
-      "stack": [
-        "Angular 17",
-        "TypeScript",
-        "PrimeNG",
-        "REST API",
-        "Kubernetes"
-      ],
-      "points": {
-        "vi": [
-          "Xây dựng các module tạo, tra cứu, quản lý và báo cáo hóa đơn điện tử.",
-          "Phát triển chức năng xuất và tải hóa đơn định dạng PDF/XML theo quy định.",
-          "Xử lý validate form phức tạp và luồng nghiệp vụ nhiều bước (lập → ký → phát hành).",
-          "Tối ưu hiệu năng giao diện với danh sách lớn."
-        ],
-        "en": [
-          "Built modules for creating, searching, managing and reporting e-invoices.",
-          "Developed PDF/XML invoice export and download per regulations.",
-          "Handled complex form validation and multi-step workflows (draft → sign → issue).",
-          "Optimized UI performance for large lists."
-        ]
-      }
-    },
-    {
-      "name": {
         "vi": "Hệ thống PUD (Pick-up and Delivery)",
         "en": "PUD System (Pick-up and Delivery)"
       },
@@ -281,6 +243,45 @@ window.PORTFOLIO_DATA = {
           "Developed and maintained business modules using MVC (controllers, views, services).",
           "Handled data processing and reporting on SQL Server.",
           "Deployed and operated the app on IIS; supported end users and fixed production issues."
+        ]
+      }
+    },
+    {
+      "name": {
+        "vi": "Core API Gateway — Trang báo cáo",
+        "en": "Core API Gateway — Reporting portal"
+      },
+      "period": {
+        "vi": "06/2026 — Nay",
+        "en": "06/2026 — 07/2026"
+      },
+      "client": "Vietnam Post",
+      "role": "Backend Developer",
+      "team": 2,
+      "featured": true,
+      "desc": {
+        "vi": "API Gateway dùng chung của các hệ thống nội bộ. Phụ trách xác thực (authentication) và phân quyền (authorization) cho trang báo cáo.",
+        "en": "Shared API Gateway for internal systems. Responsible for authentication and authorization of the reporting portal."
+      },
+      "stack": [
+        "ASP.NET Core",
+        "IdentityServer4",
+        "PostgreSQL",
+        "Docker",
+        "Jenkins"
+      ],
+      "points": {
+        "vi": [
+          "Xây dựng chức năng đăng nhập và xác thực người dùng cho trang báo cáo của API Gateway.",
+          "Cài đặt phân quyền truy cập báo cáo theo vai trò/quyền của người dùng.",
+          "Tích hợp JWT (Access Token + Refresh Token) với IdentityServer4 theo chuẩn OAuth2/OpenID Connect.",
+          "Xử lý lỗi đăng nhập và phân quyền trên môi trường production."
+        ],
+        "en": [
+          "Built login and user authentication for the API Gateway reporting portal.",
+          "Implemented role/permission-based access control for reports.",
+          "Integrated JWT (Access + Refresh Token) with IdentityServer4 following OAuth2/OpenID Connect.",
+          "Resolved login and authorization issues in production."
         ]
       }
     },
