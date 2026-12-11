@@ -139,7 +139,7 @@ window.PORTFOLIO_DATA = {
       },
       "period": {
         "vi": "06/2026 — Nay",
-        "en": "06/2026 — Present"
+        "en": "06/2026 — 07/2026"
       },
       "client": "Vietnam Post",
       "role": "Backend Developer",
