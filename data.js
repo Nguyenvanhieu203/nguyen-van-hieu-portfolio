@@ -252,7 +252,7 @@ window.PORTFOLIO_DATA = {
         "en": "Core API Gateway — Reporting portal"
       },
       "period": {
-        "vi": "06/2026 — Nay",
+        "vi": "06/2026 — 07/2026",
         "en": "06/2026 — 07/2026"
       },
       "client": "Vietnam Post",
